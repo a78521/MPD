@@ -1558,7 +1558,7 @@ https://bpkcdn03.bheem.tv/bpk-token/1ac@35caz5oolae5lw2nadsdgfas5n5xai4x3nmy4bca
 
 #EXTINF:-1 tvg-id="&TV HD" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-tvhd_0/channel_web/1170x658withlogo378606665.png" group-title="watcho",&TV HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key==11ebda9d540440dca4e45c7ca6610828:7a6ca7100d577282d48e9a5aa92b9db6
+#KODIPROP:inputstream.adaptive.license_key==0889499200b24cb684c382404a3c0a3d:025a2e95206bd1558f1e0df01c8be588
 https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/T1CCvaAQ.png" group-title="watcho",&TV SD
@@ -1569,7 +1569,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andtv/default/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/45/1/pictures-hd-logo-png_seeklogo-457044.png" group-title="watcho",&Pictures HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3185b6bf23f34e82a1de14f9fb4940bd:ef00395db55401fe7e4177ab123f7b5e
+#KODIPROP:inputstream.adaptive.license_key=2fda05d7732d4be296cd104ab973cd40:6a944e46d34eff7ab5755c538d7613c4
 https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/HivVrdof.png" group-title="watcho",&Pictures SD
@@ -1580,7 +1580,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andpictures/default/manifest.mpd
 
 #EXTINF:-1 tvg-id="9487083" tvg-name="ZEE TV HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0" group-title="watcho",ZEE TV HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=4d13822f85774a18be5a47300d5fa567:73b0c76762335601646656799bec45a9
+#KODIPROP:inputstream.adaptive.license_key=340bac0aaf554ef89695f1414e3f6df8:fd7faa8805e18569561338bec3d9e9b8
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002FYLG3.png?lock=720x540" group-title="watcho",Zee TV SD
@@ -1591,7 +1591,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetv/default/manifest.mpd
 
 #EXTINF:-1 tvg-id="9487096" tvg-name="Zee Cinema HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2316f5734094e8486486d6911fe6560/version/0" group-title="watcho",Zee Cinema HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e3c20781c90943abbea93d50d37941b8:20e139b4d422703f3dff6a5b47a5dc3e
+#KODIPROP:inputstream.adaptive.license_key=086d54905bd54864b064798d2f1c4b00:2464ea41d6cdc38eae5b5096d9a6cf17
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s159104_ld_h15_aa.png?lock=720x540" group-title="watcho",Zee Cinema SD
@@ -1601,59 +1601,59 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinema/default/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/EqDlflgi.png" group-title="watcho",Zee Action
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e3822a9690b04a43b99a6d6efe9291df:da3bc6b60cccdfb4bae89999bd19c364
+#KODIPROP:inputstream.adaptive.license_key=ab9de1a95f174d48a27ccc4475ac2760:23f6cd51202ed17c83018475eaabeb16
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/EqDlflgi.png" group-title="watcho",Zee Bollywood
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d290f092f7714f2696b713150566e259:098f8ade866e5eda2ff893893d3bd038
+#KODIPROP:inputstream.adaptive.license_key=388a652f5c6f4f0383d49284bd54db4a:1c1b6280cfa957eb9c3505d763d309b7
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd
 
 #EXTINF:-1 tvg-id="9624882" tvg-name="Zee Classic" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97ff8066a4d945d0ad72764a1f58762b/version/0" group-title="watcho",Zee Classic
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d41f124a3c4a42018efeb09adb80953c:bc430fc53f46d6781baa5f329eefa112
+#KODIPROP:inputstream.adaptive.license_key=dc3fe68fb961460aa3735d770f169eac:b9550cc37ed8bdeeb8527e883b8abb8f
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/QjKdER9Z.png" group-title="watcho",Zee Anmol
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=52d81d851bb34b6e8af3798e32139231:447747fa5e82072702f6276ba4c8fab2
+#KODIPROP:inputstream.adaptive.license_key=e38e8ceb31bd45778049404b4a6abdfc:dc2da73b220f10bfd0699a1eb92725a8
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd
 
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/diYkUOnX.png" group-title="watcho",Zee Anoml Cinema
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=54ff36fa57464794b7f622daa8e4cc89:01ce25c48665607c2e40fdb25c65d769
+#KODIPROP:inputstream.adaptive.license_key=5dd59632c95d4fe2b88e7c3ce8602559:2005daebd3d95b9b5f0a2ff7c9c8a676
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd
 
 #EXTINF:-1 tvg-id="9487057" tvg-name="Zee Anmol Cinema" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0" group-title="watcho",Zee Anmol Cinema (2)
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0eb977ff97634637965f5784aefb369a:6150c612c37fdbd1bdd996484a7f06aa
+#KODIPROP:inputstream.adaptive.license_key=f6ade91d23794fd08ca1a8401e16796b:9d4de2ac959ee0af5c906ad20b5a2fb5
 https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd
 
 
 #EXTINF:-1 tvg-id="9624883" tvg-name="Big Magic" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0" group-title="watcho",Big Magic
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e724c862b58b4384bc124e7464eb0e92:e510cda434c267b8ee53ad10eee032ad
+#KODIPROP:inputstream.adaptive.license_key=3cf3c8c095764669ac7c012b19b1fee9:4dcd24a9c474095cfc7d324d97a0dd12
 https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd
 
 #EXTINF:-1 tvg-id="9624890" tvg-name="ZEE PUNJABI" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/600751eb0b714c9992c92d8bfc78e814/version/0" group-title="watcho",Zee Punjabi
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=825394bc41b1427180c08cb524ee96d5:73629d2996cda77de6aadbed722cb4ba
+#KODIPROP:inputstream.adaptive.license_key=0fdf1fbdc6534dc7a6261d784cca8d79:071a75e2133feb1a6e979c27e0cf496c
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd
 
 #EXTINF:-1 tvg-id="9487055" tvg-name="Zee News" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/087a098c826c480796c1e9ac0ade0d82/version/0" group-title="watcho",Zee News
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6d842ed43a4341a788fe28337fcc494d:63eaf7e8eff4c90b836d559c3b696510
+#KODIPROP:inputstream.adaptive.license_key=0716eabf7ef543c28bc135b7660ca8e1:08339cf83f3ba00ab524f5cb9aa219bf
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/vExrDK9r.png" group-title="watcho",Zee Business
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c3932168eaa84f37856df2576ed6108e:3556f71a2930fe39259b95d80599007b
+#KODIPROP:inputstream.adaptive.license_key=051afd1543db48569d246ee76fd33119:f86552def98e759d0671ec0428b8e614
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png?lock=720x540" group-title="watcho",Zee Bharat
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e6665ef7e17242b0a5ba1bfbe7c2377c:dd41ad9049bc1ee57638b3e510db0ac4
+#KODIPROP:inputstream.adaptive.license_key=7a66c4bb797647838c05ba892cd91dd6:695a7d7e134cace2983095b4bcd56e59
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_BHARAT/dash/Zee_BHARAT.mpd
 
 #EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/5zkMvEbF.png" group-title="watcho",Zee Bihar Jharkhand
@@ -1663,7 +1663,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bihar_Jharkhand/dash/Zee_Bi
 
 #EXTINF:-1 tvg-id="9825961" tvg-name="Zee Delhi NCR Haryana" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ce7d48501c344dbb9fbcbd227a9fc6c7/version/0" group-title="watcho",Zee Delhi NCR Haryana
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=5df9a03fe9494986b820995af2e18b6a:83e1d73f47d8fcbcb17e471cf6ac1db9
+#KODIPROP:inputstream.adaptive.license_key=02e1a52eaca6495ebd90fcb680005800:5fac91bafa291f7a4cf3ec1e67d4057d
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd
 
 #EXTINF:-1 tvg-id="9825963" tvg-name="Zee MP Chattisgarh" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3dd06e1b5f9f498987b4bad81a153c56/version/0" group-title="watcho",Zee MP Chattisgarh
@@ -1673,7 +1673,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_MP_Chattisgarh/dash/Zee_MP_
 
 #EXTINF:-1 tvg-id="9825965" tvg-name="Zee Punjab Haryana Himachal" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6f2eafd18aa04eb8a8e9e712d7f68929/version/0" group-title="watcho",Zee Punjab Haryana Himachal
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b0463a507f4e444a9fbe3caf7b9f0578:71b0ac654fee16a13e9b8beea6dde4db
+#KODIPROP:inputstream.adaptive.license_key=ebb458108b1c458abcc8db14c2fde69f:6c8ae58bb332e740664f886dabde9b8e
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/dash/ZEE_PUNJAB_HARYANA_HIMACHAL.mpd
 
 
@@ -1745,7 +1745,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Shortstv2/default/manifest.mpd
 
 #EXTINF:-1 tvg-logo=https://dtil.tmsimg.com/assets/GNLZZGG0025L26R.png?lock=720x540" group-title="watcho",Zing
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=595d62e7a85f4a8e8ef6741e972fc141:3a159c8b4c09bb793b54188349dde1bf
+#KODIPROP:inputstream.adaptive.license_key=a67982f264b84441a99741cbe97097f2:143cfa0b95c35a02e773c946997dc07f
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd
 
 
@@ -1851,7 +1851,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd
 #EXTINF:-1 tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0" group-title="watcho",Wion
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.manifest_type=5f4d4d33a70f4825af71d8a108c66c40:888d0aeeab486198f8a261348da60a3f
+#KODIPROP:inputstream.adaptive.manifest_type=d1127b2492a34527abcefb63a795192d:3ba9d91329ade2064c91c3057e42d5e7
 https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd
 
 
@@ -1863,7 +1863,7 @@ https://d2o8pibksxtln6.cloudfront.net/live/media/Times_Now/dash/Times_Now.mpd
 
 #EXTINF:-1 tvg-id="9650645" tvg-name="Zee Zest" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0" group-title="watcho",Zee Zest
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1c3f321a2cf414885eec28a83b63aa9:1f8df8288b58b61ebc3a08563bcff779
+#KODIPROP:inputstream.adaptive.license_key=7a2f20150996448c906ca3f8b829f0d2:4a0e64c5c29f148371e1a6a65a6d5a7e
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
 
 
@@ -1927,12 +1927,13 @@ https://login.bheem.tv/bpk-tv/22401/output/index.mpd
 
 #EXTINF:-1 tvg-chno="631" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00352H3S.png?lock=720x540" group-title="watcho",Unite8 Sports 1 HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8894ae43ddb54a72a5118fe1f6fea40f:379943761ec95877480e02a564b00cbe
+#KODIPROP:inputstream.adaptive.license_key=38774c25e6e2419ba3a277ea50d51534:7ddadd3e0c61d294139f2b35add0baa7
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+
 
 #EXTINF:-1 tvg-chno="631" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0" group-title="watcho",Unite8 Sports 2 HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1875fac3a164261be27960bc143c4cf:a3acc0f5ee1424a86c7b1f197de07669
+#KODIPROP:inputstream.adaptive.license_key=3f125262b7194c7f86cf10b335da267e:f8b51d1b68f2f1de0c1d9b592caf9902
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
 
 
