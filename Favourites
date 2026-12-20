@@ -96,6 +96,36 @@ https://raw.githubusercontent.com/a78521/Channels/refs/heads/main/Nat%20Geo%20HD
 https://raw.githubusercontent.com/a78521/Channels/refs/heads/main/Nat%20Geo%20Wild%20HD.m3u8
 
 
+========================================================= CBS ===========================================================================================================
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsBoston.us.png" group-title="CBS",CBS News Boston
+https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
+#https://jmp2.uk/plu-5eb1af2ad345340008fccd1e.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsChicago.us.png" group-title="CBS",CBS News Chicago
+https://jmp2.uk/plu-5eb1aeb2fd4b8a00076c2047.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsColorado.us.png" group-title="CBS",CBS News Colorado
+https://jmp2.uk/plu-5eb1b12146cba40007aa7e5d.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsDetroit.us.png" group-title="CBS",CBS News Detroit
+https://jmp2.uk/plu-634f2610d5023700078f7dee.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsLosAngeles.us.png" group-title="CBS",CBS News Los Angeles
+https://jmp2.uk/plu-5dc481cda1d430000948a1b4.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsLosAngeles.us.png" group-title="CBS",CBS News Miami
+https://jmp2.uk/plu-60fb299b79498900070b29e0.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsMinnesota.us.png" group-title="CBS",CBS News Minnesota
+https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsMinnesota.us.png" group-title="CBS",CBS News New York
+https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsMinnesota.us.png" group-title="CBS",CBS Sports HQ
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+
 ========================================================= Darshan ===========================================================================================================
 
 #EXTINF:-1 tvg-id="24272" tvg-chno="109" tvg-name="iskcon-vrindavan" "tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1141860372ISKCON_TVW_720x960.webp" group-title="Darshan",ISKCON Vrindavan
