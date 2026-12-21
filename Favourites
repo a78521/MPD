@@ -1310,7 +1310,9 @@ https://mumt01.tangotv.in/O5aw8Zn3FASTMIX/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Maati TV
 https://mumt03.tangotv.in/Dsly5z3HMATTITV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Pankh HD
-https://mumt04.tangotv.in/m18aqlK4PANKH/index.m3u8
+https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Tango TV",Ragni
+https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Tadka
 https://mumt03.tangotv.in/Dsly5z3HTADKA/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Total TV
@@ -1318,7 +1320,7 @@ https://mumt04.tangotv.in/m18aqlK4TOTALTV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Gangaur
 https://mumt04.tangotv.in/m18aqlK4GANGAURTV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Padharo Sa
-https://mumt03.tangotv.in/Dsly5z3HPADHAROSA/index.m3u8
+https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Classic Hits
@@ -1396,17 +1398,22 @@ https://mumt01.tangotv.in/HINDIHITS/index.m3u8
 https://mumt03.tangotv.in/Dsly5z3HMELODYHITS/index.m3u8
 #EXTINF:0, tvg-logo="" group-title="Tango TV",Classic Hits
 https://mumt03.tangotv.in/CLASSICHITS/index.m3u8
-
+#EXTINF:0, tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Tango TV",Hindi Hits HD
+https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143539_ld_h15_aa.png?lock=720x540" group-title="Tango TV",MH1
-https://streams.tangotv.in/MHONEDILSE/ORIGIN/index.m3u8
+https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540" group-title="Tango TV",MH1 News
 https://streams.tangotv.in/MHONENEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://dilse.mhone.in/wp-content/uploads/2022/02/MH-ONE-dil-se-LOGO-white-copy.png" group-title="Tango TV",MH1 Dil Se
 https://mumt01.tangotv.in/O5aw8Zn3MHONEDILSE/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",MH1 Movies
 https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Tango TV",Movie Punjab
+https://samitaorigin.tangotv.in/MOVIEPUNJAB/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Apna Punjab
 https://mumt03.tangotv.in/Dsly5z3HAPNAPUNJAB/index.m3u8
@@ -1423,7 +1430,7 @@ https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8
 https://mumt02.tangotv.in/PUNJABITV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Punjabi Beats
 https://mumt07.tangotv.in/zHjX9OFlPUNJABIBEATS/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Punjabi Music HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Tango TV",Punjabi Music HD
 https://mumt07.tangotv.in/zHjX9OFlPUNJABIMUSICHD/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Punjabi Music HD
 https://mumt02.tangotv.in/PUNJABIMUSICHD/index.m3u8
@@ -1441,7 +1448,7 @@ https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8
 #https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_UMANG/images/LOGO_HD/image.png" group-title="Tango TV",Shemaroo Umang
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Shemaroo Josh
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ShemarooJosh.in.png" group-title="Tango TV",Shemaroo Josh
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
 
 
@@ -1463,11 +1470,11 @@ https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" group-title="Tango TV",Unique TV
 https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Sangeet Bangla
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/SangeetBangla.in.png" group-title="Tango TV",Sangeet Bangla
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Sangeet Bhojpuri
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/SangeetBhojpuri.in.png" group-title="Tango TV",Sangeet Bhojpuri
 https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Sangeet Marathi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/SangeetMarathi.in.png" group-title="Tango TV",Sangeet Marathi
 https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/PTCNews.in.png" group-title="Tango TV",PTC News
@@ -1501,7 +1508,7 @@ https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 https://mumt03.tangotv.in/GOLDMINES2/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Goldmines Movies
 https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Goldmines Bollywood
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/GoldminesBollywood.in.png" group-title="Tango TV",Goldmines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",DD National HD
@@ -1513,7 +1520,7 @@ https://mumt04.tangotv.in/DDNEWS/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan Movies
 https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan Prime
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Tango TV",Manoranjan Prime
 https://mumt02.tangotv.in/MANORANJANPRIME/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan Grand
 https://mumt02.tangotv.in/MANORANJANGRAND/index.m3u8
@@ -1613,6 +1620,8 @@ https://mumt05.tangotv.in/87NeALx2SATSANG/index.m3u8
 https://mumt05.tangotv.in/87NeALx2SANSKAR/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Shraddha MH1
 https://mumt01.tangotv.in/O5aw8Zn3MHONESHRADDHA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ShubhTV.in.png" group-title="Tango TV",Shubh
+https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Subhari TV
 https://mumt04.tangotv.in/SUBHARTITV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Vedic
@@ -3226,8 +3235,11 @@ https://plutotv.keralive.workers.dev/plu-62bdb75c3afd1200079146a6.m3u8
 https://streams2.sofast.tv/ptnr-lgtv/title-4K-TRAVEL-TV-ENG_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f92ab8c4-4897-46ad-8da0-d09d4a9bb25f/manifest.m3u8
 #https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/4k-travel-tv/manifest.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="4K",Travelxp 4K HDR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/Travelxp.in.png" group-title="4K",Travelxp 4K HDR (Tata)
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/Travelxp.in.png" group-title="4K",Travelxp 4K HDR
+http://88.212.7.14/live/travel_xp_4k/index.m3u8
 
 ============================================================= Ambiance===================================================================================================================
 
@@ -7107,8 +7119,9 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sagamusic-xiaomi/p
 #EXTINF:-1 tvg-logo="" group-title="Xiaomi TV",Saga Music Haryanvi
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sagamusicharyanvi-xiaomi/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Xiaomi TV",YRF Music
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/YRFMusic.in.png" group-title="Xiaomi TV",YRF Music
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+#https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Xiaomi TV",ABP News
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-abpnews-xiaomi/playlist.m3u8
@@ -7893,7 +7906,7 @@ https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-sa
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #https://livehub-voidnet.onrender.com/cluster/streamcore/in/INDIATODAY_StreamOrchestrator.m3u8
 
-#EXTINF:0, tvg-logo="" group-title="English News",TOI Global
+#EXTINF:0, tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/TOIGlobal.in.png" group-title="English News",TOI Global
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
 
 #EXTINF:0, tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800001D8_20240131T032458SQUARE.png_20240131032459.png" group-title="English News",NDTV 24x7
@@ -8428,8 +8441,10 @@ https://mumt03.tangotv.in/Dsly5z3HCLASSICHITS/index.m3u8
 #EXTINF:0, tvg-logo="" group-title="Hindi Music",Evergreen Hits
 https://mumt07.tangotv.in/zHjX9OFlEVERGREENHITS2/index.m3u8
 
-
-
+#EXTINF:0, tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/Zoom.in.png" group-title="Hindi Music",Zoom
+https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
+#https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 
 ======================================================== Regional Music ===========================================================================================================
 
@@ -8570,7 +8585,7 @@ https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Hindi Movies",Goldmines 2
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Hindi Movies",Goldmines Action
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Hindi Movies",Goldmines Action
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G90YhWRg/goldmine-bollywood.jpg" group-title="Hindi Movies",Goldmines Bollywood
@@ -8804,7 +8819,7 @@ https://etv.keralive.workers.dev/090823/smil:ristheyamerica.smil/playlist.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/rishteyuk_1800/chunks.m3u8
 
 #EXTINF:0, tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3700007OZ_20250624T021650SQUARE.png" group-title="Hindi Entertainment",&TV HD UK
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8?ads.wurl_channel=1851&ads.wurl_name=AndTV&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT
+https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #https://jmp2.uk/stvp-GB800002OP
 
 #EXTINF:0, tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN1700011V7_20260623T014837SQUARE.png" group-title="Hindi Entertainment",Epic Bharat
@@ -8843,6 +8858,7 @@ https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:0, tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN1700011V7_20260623T014837SQUARE.png" group-title="Hindi Entertainment",Epic Bharat
 https://d1mbzned5sqs2u.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-2umk3abbv7b2o/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 #https://epiconvh.akamaized.net/live/nazara/master.m3u8
+#https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
 
 
 #EXTINF:0, tvg-logo="" group-title="Hindi Entertainment",Anjan TV
@@ -11229,12 +11245,12 @@ https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b26280
 
 #EXTINF:-1 tvg-logo="" group-title="Yupp TV",Colors APAC
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Yupp TV",Colors ME
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ColorsMENA.in.png" group-title="Yupp TV",Colors ME
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Yupp TV",Colors Rishtey UK
 https://d1rc86nwwc9fag.cloudfront.net/260723/rishteyuk_600/chunks.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Yupp TV",Colors Rishtey America
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ColorsRishteyAmericas.in.png" group-title="Yupp TV",Colors Rishtey America
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Yupp TV",Colors Cineplex
@@ -11305,7 +11321,7 @@ https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-198870/zeebiharjharkhand_2500k.m
 https://tv9live.yuppcdn.net/vglive-sk-526536/v1/019e01ace8511ea540a871e333268/019e01ad3da31ea55784752988551/main.m3u8
 #https://vg-tv9yupp.vgcdn.net/vglive-sk-526536/v1/019e01ace8511ea540a871e333268/019e01ad3da31ea55784752988551/main.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Yupp TV",Wow Kidz
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Yupp TV",Wow Kidz
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/krishna-vani.png" group-title="Yupp TV",Krishna Vani
