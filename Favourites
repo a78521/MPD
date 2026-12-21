@@ -899,7 +899,7 @@ http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
 http://163.61.226.31:9981/stream/channelid/326226352?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540" group-title="Free Dish",Republic Bharat
 http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Free Dish",GNT
+#EXTINF:-1 tvg-id="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/GoodNewsToday.in.png" tvg-logo="" group-title="Free Dish",GNT
 http://163.61.226.31:9981/stream/channelid/1288881331?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://dtil.tmsimg.com/assets/s144027_ld_h15_aa.png?lock=720x540" group-title="Free Dish",TV9 Bharatvarsh
 http://163.61.226.31:9981/stream/channelid/581061846?profile=pass
@@ -1336,12 +1336,12 @@ https://mumt01.tangotv.in/O5aw8Zn3HollywoodBW/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NFYY1.png?lock=720x540" group-title="Tango TV",Pasand TV
 https://mumt01.tangotv.in/PASANDTV/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Hindi Movies",Oscar Movies Bhojpuri
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/OscarMoviesBhojpuri.in.png" group-title="Hindi Movies",Oscar Movies Bhojpuri
 https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hi_Dost.png" group-title="Tango TV",Hi Dost
-https://mumt03.tangotv.in/HIDOST/index.m3u8
+https://samitaorigin.tangotv.in/HIDOST/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" group-title="Tango TV",E24
 https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Food Food
@@ -1377,9 +1377,11 @@ https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lxgXHx4.png" group-title="Tango TV",Mastii
 https://mumt02.tangotv.in/MASTIII/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",Music India
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/MusicIndia.in.png" group-title="Tango TV",Music India
 https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
 #https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Insync.png" group-title="Tango TV",InSync
 https://mumt04.tangotv.in/INSYNC/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Epic Music
@@ -1468,12 +1470,12 @@ https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Sangeet Marathi
 https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Tango TV",PTC News
-https://mumt02.tangotv.in/PTCNEWS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/PTCNews.in.png" group-title="Tango TV",PTC News
+https://mumt06.tangotv.in/qYyB8fXVPTCNEWS/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_MUSIC/images/LOGO_HD/image.png" group-title="Tango TV",PTC Music
 https://mumt04.tangotv.in/m18aqlK4PTCMUSIC/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_CHAKDE/images/LOGO_HD/image.png" group-title="Tango TV",PTC Chakde
-https://mumt02.tangotv.in/PTCCHAKDE/index.m3u8
+#https://mumt06.tangotv.in/qYyB8fXVPTCCHAKDE/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",PTC Simran
 https://mumt05.tangotv.in/87NeALx2PTCSIMRAN/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_PUNJABI/images/LOGO_HD/image.png" group-title="Tango TV",PTC Punjabi
@@ -3316,14 +3318,24 @@ https://cdn.ottlive.co.in/mahuakhabar/tracks-v1a1/mono.m3u8
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Wild Life & Nature",Love the Planet
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/ts-eu-w1-n2/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Wild Life & Nature",Earth Touch TV
 https://amg01823-earthtouch-amg01823c1-lg-gb-611.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg01823-earthtouch-earthtouch-lggb/playlist.m3u8
 #https://amg01823-amg01823c1-lg-se-10084.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01823-earthtouch-earthtouch-lgse/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/LoveNature.ca.png" group-title="Wild Life & Nature",Love Nature
+https://bamus-klowdtv.amagi.tv/playlist.m3u8
+#https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Wild Life & Nature",Wild Stuff
 https://amg01076-amg01076c8-samsung-in-7058.playouts.now.amagi.tv/playlist/amg01076-lightning-pulse-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Wild Life & Nature",Nature Time
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/NatureTime.ca.png" group-title="Wild Life & Nature",Nature Time
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8
 #https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeemea-lgse/playlist.m3u8
+
+
 #EXTINF:-1 tvg-logo="" group-title="Wild Life & Nature",Terra Mater Wild TV
 https://amg01775-amg01775c1-amgplt0049.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01775-amg01775c1-amgplt0049/playlist.m3u8
 #https://amg01775-amg01775c1-amgplt0086.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0086/playlist.m3u8
@@ -3536,11 +3548,13 @@ https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.t
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD50000320_20250107T030722SQUARE.png" group-title="UK",Mystery TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="UK",Space Science Now
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/SpaceScienceNow.us.png" group-title="UK",Space Science Now
 https://amg00376-magellan-amg00376c14-rakuten-uk-1694.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-rakutenuk/playlist.m3u8
+#https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="UK",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="" group-title="UK",Ninja Warrior
 https://amg00654-itv-amg00654c27-rakuten-uk-5295.playouts.now.amagi.tv/1080p-vtt/index.m3u8
@@ -4195,6 +4209,10 @@ https://debzvrwex1ip7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://d3em2dvvzq3oj4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-23j2wegjm8ftd/Evolution_Earth.m3u8
 
 
+#EXTINF:0, tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/PopularScience.us.png" group-title="Infotainment",Popular Science
+https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
+
+
 #EXTINF:0, tvg-logo="https://d2aqhkzukipl76.cloudfront.net/SPACE-SERIES/logo/Spaceseries-400x200.png" group-title="Infotainment",Space Series
 https://streams2.sofast.tv/ptnr-lg/title-Space_Series_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e7c8dc3b-ce82-46d1-bd86-426fd5c8adf0/manifest.m3u8
 #https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=66d13b2e131c1f514209cdee&AV_CHANNEL_NAME=SPACE-SERIES
@@ -4204,6 +4222,9 @@ https://amg00136-wbd-amg00136c83-lg-us-9807.playouts.now.amagi.tv/playlist/amg00
 
 #EXTINF:0, tvg-logo="" group-title="Infotainment",Space Live
 https://d111bsx9oooqoh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nc099t1l922mf/playlist.m3u8
+
+#EXTINF:0, tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/SpaceScienceNow.us.png" group-title="Infotainment",Space Science Now
+https://amg00376-magellan-amg00376c14-rakuten-uk-1694.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-rakutenuk/playlist.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="Infotainment",Air Space
 https://9c8418ea80924443bf6a437d9be28be7.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/TCLTVPlus_AIRandSPACE/playlist.m3u8
@@ -4414,6 +4435,9 @@ https://vglivessai.akamaized.net/ptnr-lg/title-PocketFilms_LGIndia/sg/v1/master/
 #EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/pitaara/logo/pitaara_400x200.png" group-title="LG TV",Pitaara
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://vglivessai.akamaized.net/ptnr-lgtv/title-PitaaraTV_NonSSAI_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/36a2c703-80b0-44c3-b615-c6d830f42d42/playlist.m3u8
+#https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8
+#https://d3i5c1nmken8bh.cloudfront.net/Live/Pitaara_TV_SCTE/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/pitaara-comedy/logo/pitaara comedy_400x200.png" group-title="LG TV",Pitaara comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
@@ -5754,7 +5778,8 @@ https://cc-2a4gz0sqmozw5.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #https://jmp2.uk/stvp-IN4000001LP
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000002JA_20260623T015122SQUARE.png" group-title="Samsung TV",India TV Speed News
-https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
+https://cc-lyf4c0hwzg5dd.akamaized.net/v1/vglive-sk-479089/main.m3u8
+#https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
 #https://jmp2.uk/stvp-IN4000002JA
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2600020H9_20240911T003806SQUARE.png" group-title="Samsung TV",India TV Aap Ki Adalat
@@ -7064,7 +7089,7 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/aed713462c734923aac946a547265288/in
 
 #EXTINF:-1 tvg-id="10550" tvg-logo="" group-title="Waves",Ayush Next
 https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
-#EXTINF:-1 tvg-id="10550" tvg-logo="" group-title="Waves",RT India
+#EXTINF:-1 tvg-id="10550" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/RTIndia.in.png" group-title="Waves",RT India
 https://rt-india.rttv.com/live/rtindia/tracks-v1a1/index.m3u8
 
 
@@ -7856,6 +7881,7 @@ https://nw18live.cdn.jio.com/bpk-tv/Firstpost_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/NN_400x200-px-updated.jpg" group-title="English News",News9 Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://amg01106-tv9-amg01106c3-lg-in-2095.playouts.now.amagi.tv/playlist/amg01106-tv9fast-news9-lgin/playlist.m3u8
+#https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8
 
 #EXTINF:0, tvg-logo="https://s3.ap-south-1.amazonaws.com/media.playboxtv.in/content/liveTv/695950420.jpeg" group-title="English News",Republic India
 https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
@@ -7865,6 +7891,7 @@ https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-sa
 
 #EXTINF:0, tvg-logo="https://s3.ap-south-1.amazonaws.com/media.playboxtv.in/content/liveTv/PBha-10547.jpg" group-title="English News",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#https://livehub-voidnet.onrender.com/cluster/streamcore/in/INDIATODAY_StreamOrchestrator.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="English News",TOI Global
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
@@ -7923,12 +7950,14 @@ https://amg01448-amg01448c14-samsung-in-3493.playouts.now.amagi.tv/playlist/amg0
 
 #EXTINF:0, tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Rajasthan.png" group-title="Regional News",News India 18 Rajasthan
 https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8
+#https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
 
 #EXTINF:0, tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Purvaiya.png" group-title="Regional News",News India 18 BH/JK
 https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="Regional News",News India 18 UP/UK
 https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8
+#https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8
 
 
 
@@ -8547,9 +8576,9 @@ https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G90YhWRg/goldmine-bollywood.jpg" group-title="Hindi Movies",Goldmines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Hindi Movies",Goldmines Movies
-http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass 
-#https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/GoldminesMovies.in.png" group-title="Hindi Movies",Goldmines Movies
+https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
+#http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
 
 ======================================================== English Movies ===========================================================================================================
 
@@ -8915,12 +8944,16 @@ https://live20.bozztv.com/giatvplayout7/giatv-210715/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0, tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/prime-asia-1774905958234.jpg" group-title="Punjabi",Prime Asia HD
 http://primeasia.mine.nu/Patv_Ind_FHD/index.m3u8
 #https://stream.ottlive.co.in/primeasia/index.m3u8
+#https://stream.ottlive.co.in/primeasia/index.m3u8
 
 #EXTINF:0, tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/prime-asia-1774905958234.jpg" group-title="Punjabi",Prime Asia HD
 #http://primeasia.selfip.net/Samsung/index.m3u8
 
 #EXTINF:0, tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pitaara-1722633239590-1739730034535.jpg" group-title="Punjabi",Pitaara
 https://janya-pitaaralive.akamaized.net/ptnr-Khabriya/title-PitaaraTV_SSAI/v1/vglive-sk-326599/playlist.m3u8
+
+#EXTINF:0, tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/TAGTV.ca.png" group-title="Punjabi",Tag TV
+http://cdn11.live247stream.com/tag/tv/playlist.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="Punjabi",Desi Junction
 https://neotv.ottlive.co.in/desijunction/desijunction/index.m3u8
@@ -11268,9 +11301,9 @@ https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-198870/zeebiharjharkhand_2500k.m
 
 
 
-#EXTINF:-1 tvg-logo="" group-title="Yupp TV",News 9
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/News9Live.in.png" group-title="Yupp TV",News 9
 https://tv9live.yuppcdn.net/vglive-sk-526536/v1/019e01ace8511ea540a871e333268/019e01ad3da31ea55784752988551/main.m3u8
-
+#https://vg-tv9yupp.vgcdn.net/vglive-sk-526536/v1/019e01ace8511ea540a871e333268/019e01ad3da31ea55784752988551/main.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Yupp TV",Wow Kidz
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
