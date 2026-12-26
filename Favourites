@@ -3236,6 +3236,11 @@ https://mbc-shahid.keralive.workers.dev/tx012/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://bhoomtv.org
 https://plutotv.keralive.workers.dev/plu-62bdb75c3afd1200079146a6.m3u8
 
+
+#EXTINF:-1 tvg-logo="" group-title="tulnit",Milatary History
+#EXTVLCOPT:http-referrer=https://bhoomtv.org
+https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8
+
 ============================================================= 4K===================================================================================================================
 
 #EXTINF:-1 tvg-logo="" group-title="4K",4K Travel
