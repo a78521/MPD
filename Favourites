@@ -4474,6 +4474,12 @@ https://amg00223-unisys-amg00223c2-lg-in-2045.playouts.now.amagi.tv/playlist/amg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://amg00223-unisys-amg00223c5-lg-in-2048.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-sagamusic-lgin/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-music/logo/400x200.jpg" group-title="LG TV",Epic Music
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a7d66c7e-f175-46f4-aaa1-610102ac8d8e/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/nh-bollyraga/logo/NHBollyRaga_400x200.png" group-title="LG TV",NH BollyRaga
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a90d247a-1b51-48c7-aaa7-f94e0cee05cc/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XM/9xm_logo_resized_white_400x200.png" group-title="LG TV",9XM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
@@ -4492,11 +4498,17 @@ https://amg01281-amg01281c1-amgplt0173.playout.now3.amagi.tv/playlist/amg01281-a
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Ghaintpunjab/logo_400x200.png" group-title="LG TV",Ghaint Punjab
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://amg00223-unisys-amg00223c3-lg-in-2050.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-ghaintpunjab-lgin/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ptc-music/logo/PTC Music_400x200.png" group-title="LG TV",PTC Music
+https://gnext-lg.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3992185a-2b2f-4e5b-86f9-6f123645bb5c/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SagaMusic/saga_haryanvi_logo_resized_black_400x200.png" group-title="LG TV",Saga Music Haryanvi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://amg00223-unisys-amg00223c4-lg-in-2049.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-sagamusicharyanvi-lgin/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/soulful/logo/Soulful_400X200.png" group-title="LG TV",Soulful
+https://onetake-lg.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c2ad4a29-5e78-45e7-9197-b6a57a4a5dbc/playlist.m3u8
 
 
 
@@ -4545,8 +4557,8 @@ https://amg13643-amg13643c4-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 
 
 
-
-
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/200x400_Logo.png" group-title="LG TV",Smart Healthy Living
+https://amg16109-shgliving-amg16109c1-lg-in-2094.playouts.now.amagi.tv/playlist/amg16109-shglivingnetwork-smarthealthygreenliving-lgin/playlist.m3u8
 
 
 
@@ -4597,9 +4609,23 @@ https://amg00861-terncloud-amg00861c9-lg-in-2363.playouts.now.amagi.tv/playlist/
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/shgl_logo_resized_400x200.png" group-title="LG TV",Smart Healthy Green Living
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://amg16109-shgliving-amg16109c1-lg-in-2094.playouts.now.amagi.tv/playlist/amg16109-shglivingnetwork-smarthealthygreenliving-lgin/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/spaceseries/logo/Spaceseries-400x200.png" group-title="LG TV",Space Series
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://streams2.sofast.tv/ptnr-lg/title-Space_Series_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e7c8dc3b-ce82-46d1-bd86-426fd5c8adf0/manifest.m3u8
+#https://vglivessai.akamaized.net/ptnr-lg/title-Space_Series-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/72d23019-08da-468c-9914-1f3f68913120/manifest.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/hooray-rhymes/logo/Hooray-rhymes_Logo_400x200.png" group-title="LG TV",Hooray Rhymes
+https://yupptv-onetakemedia.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d7cbb708-120f-4405-a010-142b4f90ff55/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-kids/logo/400x200.jpg" group-title="LG TV",Epic Kids
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/53d859e3-0ef3-47d4-ac80-01db467b7676/master.m3u8
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/automotions/logo/Automotions-400x200.png" group-title="LG TV",AUTOMOTIONS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://vglivessai.akamaized.net/ptnr-lg/title-AUTOMOTIONS-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2249fc5e-e639-4c40-8ee2-7dc5950325d7/manifest.m3u8
