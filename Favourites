@@ -1140,6 +1140,8 @@ https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_TV.png" group-title="Runn TV",Epic TV
 https://epictv.cdn.runn.tv/master.m3u8
+#https://d1fodel5fjpe8b.cloudfront.net/in10/epictv-o_1080p/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_Bharat.png" group-title="Runn TV",Epic Bharat
 https://epicbharat.cdn.runn.tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_Crimes.png" group-title="Runn TV",Epic Crimes
@@ -1148,6 +1150,8 @@ https://epiccrimes.cdn.runn.tv/master.m3u8
 https://epicbhojpuri.cdn.runn.tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_Music.png" group-title="Runn TV",Epic Music
 https://epicmusic.cdn.runn.tv/master.m3u8
+#https://epicmusic.cdn.runn.tv/in10/Epic-Music-o_1080p/chunks.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_Kids.png" group-title="Runn TV",Epic Kids
 https://epickids.cdn.runn.tv/master.m3u8
 
@@ -1388,7 +1392,8 @@ https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Insync.png" group-title="Tango TV",InSync
 https://mumt04.tangotv.in/INSYNC/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Epic Music
-https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/tracks-v1a1/mono.m3u8
+https://streams.tangotv.in/EPICMUSIC/ORIGIN/tracks-v1a1/mono.m3u8
+#https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Evergreen Hits
 https://mumt07.tangotv.in/zHjX9OFlEVERGREENHITS2/index.m3u8
@@ -4436,6 +4441,9 @@ https://amg00882-amg00882c2-lg-in-5560.playouts.now.amagi.tv/playlist/amg00882-e
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/BAGConvergence/E24/E24-Logo.jpg" group-title="LG TV",E24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
 https://amg13643-amg13643c2-amgplt0173.playout.now3.amagi.tv/playlist/amg13643-amg13643c2-amgplt0173/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="LG TV",Hollywood Bharat
+https://hollywoodbharat-dlt-adns.airteledge.in/OTM/OTM_HollywoodBharat-SCTE_CDN/OTM/OTM_HollywoodBharat-SCTE_5000/playlist.m3u8
 
 
 EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/bollywood-masala-tv-epg/logo/Bollywood Masala Tv_400x200.png" group-title="LG TV",bollywood-masala-tv
@@ -11356,6 +11364,10 @@ https://tv9live.yuppcdn.net/vglive-sk-526536/v1/019e01ace8511ea540a871e333268/01
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Yupp TV",Wow Kidz
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
+
+#EXTINF:-1 tvg-logo="" group-title="Yupp TV",GTC Pynjabi
+https://vglivessai.akamaized.net/ptnr-yupptv/title-GTC_Punjabi/in/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/0abf23f0-9db1-4879-9822-a414ae3a3ffa/5a670460a1acbd3fa48cacba6ef4cca5/3.m3u8
 
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/krishna-vani.png" group-title="Yupp TV",Krishna Vani
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:krishnavani.smil/chunklist.m3u8
