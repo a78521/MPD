@@ -9030,6 +9030,10 @@ https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8
 https://tv.hamdardtv.com/hamdard/tracks-v1a1/mono.m3u8
 
 
+#EXTINF:0, tvg-logo="https://i.imgur.com/IM4D8Wz.png" group-title="Punjabi",Apna Punjan
+https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/tracks-v1a1/mono.m3u8
+
+
 #EXTINF:0, tvg-logo="" group-title="Punjabi",Punjab TV
 https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8 
 
