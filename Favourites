@@ -9213,7 +9213,8 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/in
 #https://mumt04.tangotv.in/m18aqlK4PTCMUSIC/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RVshdr29/PTC-NEWS.png" group-title="PTC",PTC News
-https://mumt02.tangotv.in/PTCNEWS/index.m3u8
+https://ptc.cdn.runn.tv/ptc_newsCDN/master/ptc_news/1080p/playlist.m3u8
+#https://mumt02.tangotv.in/PTCNEWS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FsQVvSKJ/PTC-CHAKDE.png" group-title="PTC",PTC Chakde
 https://mumt02.tangotv.in/PTCCHAKDE/index.m3u8
