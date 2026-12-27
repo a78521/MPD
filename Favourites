@@ -1138,6 +1138,16 @@ https://b4u-music.cdn.runn.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/B4UBHO/Mobile/thumbnail/7904ddf9-245b-42bf-ba57-dc482fbb41f7.png" group-title="Runn TV",B4U Bhojpuri
 https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 
+
+#EXTINF:-1 tvg-logo="" group-title="Runn TV",Eros Bollywood Cinema
+https://eros-blywdcnm.cdn.runn.tv/eros/stream/blywcm/playlist.m3u8
+#https://amg00713-amg00713c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00713-amg00713c3-amgplt0173/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="Runn TV",Eros Entertainment
+https://eros-entrtnmnt.cdn.runn.tv/eros/stream/ersent/playlist.m3u8
+#https://amg00713-amg00713c2-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00713-amg00713c2-amgplt0173/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_TV.png" group-title="Runn TV",Epic TV
 https://epictv.cdn.runn.tv/master.m3u8
 #https://d1fodel5fjpe8b.cloudfront.net/in10/epictv-o_1080p/master.m3u8
@@ -1154,7 +1164,7 @@ https://epicmusic.cdn.runn.tv/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/m3u-iptv/live/refs/heads/main/Images/Epic_Kids.png" group-title="Runn TV",Epic Kids
 https://epickids.cdn.runn.tv/master.m3u8
-
+#https://ssai.adstudio.runn.media/manifest/live/runntv/epickids/runntv/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ALTMOV/Web/thumbnail/6b0ed93c-db95-4d9b-8bad-a0c0245782c2.png" group-title="Runn TV",All Time Movies
 https://alltimemovies.cdn.runn.tv/penmusic/stream/altmov/playlist.m3u8
@@ -1392,7 +1402,7 @@ https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Insync.png" group-title="Tango TV",InSync
 https://mumt04.tangotv.in/INSYNC/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Epic Music
-https://streams.tangotv.in/EPICMUSIC/ORIGIN/tracks-v1a1/mono.m3u8
+https://streams.tangotv.in/EPICMUSIC/ORIGIN/index.m3u8
 #https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Evergreen Hits
@@ -2948,14 +2958,13 @@ https://285abc3a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2
 #EXTVLCOPT:http-referrer=https://techtraveleat.in
 https://colors.keralive.workers.dev/260723/smil:zeetvapachd.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="tulnit",Zee Cinema HD Yupp APAC
-#EXTVLCOPT:http-referrer=https://bhoomtv.me/
-https://yupp-origin-vt.keralive.workers.dev/28072023/zeecinemaapachd_800/chunklist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="tulnit",Zee TV Canada
+#EXTINF:-1 tvg-logo="" group-title="tulnit",Zee TV HD APAC
 #EXTVLCOPT:http-referrer=https://techtraveleat.in
-https://toober.keralive.workers.dev/4c3caf7294b3/c8bf99484885/playlist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="tulnit",Zee Cinema HD APAC
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+https://da86m1sqpm3o0.cloudfront.net/230822/zeecinemaapachd.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="tulnit",Zee TV DE
 #EXTVLCOPT:http-referrer=https://bhoomtv.me
@@ -4449,6 +4458,10 @@ https://amg13643-amg13643c2-amgplt0173.playout.now3.amagi.tv/playlist/amg13643-a
 
 #EXTINF:-1 tvg-logo="" group-title="LG TV",Hollywood Bharat
 https://hollywoodbharat-dlt-adns.airteledge.in/OTM/OTM_HollywoodBharat-SCTE_CDN/OTM/OTM_HollywoodBharat-SCTE_5000/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="LG TV",Laughter Shots
+https://laughershots-live.airteledge.in/OTM/OTM_Laughter_Shots_SCTE/OTM/OTM_Laughter_Shots_SCTE_5000/playlist.m3u8
+#https://vglivessai.akamaized.net/ptnr-lg/title-LaughterShots_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5be888da-9d5b-4e52-ab98-9a857df2f81a/playlist.m3u8
 
 
 EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/bollywood-masala-tv-epg/logo/Bollywood Masala Tv_400x200.png" group-title="LG TV",bollywood-masala-tv
@@ -11374,6 +11387,10 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/zeetvapachd_2500/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Yupp TV",Zee Cinema HD APAC
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeecinemaapachd.smil/chunklist_b2628000.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Yupp TV",9XM
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjalwa.smil/index.m3u8
+https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jalwa/dash_fta/9X_Jalwa.mpd
 
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-330-j5jl5on4-v2/imageContent-330-j5jl5on4-m2.png" group-title="Yupp TV",MTV India
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
