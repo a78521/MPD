@@ -1478,7 +1478,7 @@ https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Anjan TV
-https://mumt02.tangotv.in/ANJANTV/index.m3u8
+https://samitaorigin.tangotv.in/ANJANTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Pasand TV
 https://mumt01.tangotv.in/O5aw8Zn3PASANDTV/index.m3u8
 
@@ -1522,11 +1522,13 @@ https://mumt06.tangotv.in/qYyB8fXVWPNWORLDPUNJABI/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Goldmines
 https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Goldmines 2
-https://mumt03.tangotv.in/GOLDMINES2/index.m3u8
+https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Goldmines Movies
 https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/GoldminesBollywood.in.png" group-title="Tango TV",Goldmines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
+#https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8
+#https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",DD National HD
 https://mumt01.tangotv.in/DDNATIONALHD/index.m3u8
@@ -1534,19 +1536,19 @@ https://mumt01.tangotv.in/DDNATIONALHD/index.m3u8
 https://mumt04.tangotv.in/DDNEWS/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan TV
-https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8
+https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan Movies
 https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Tango TV",Manoranjan Prime
-https://mumt02.tangotv.in/MANORANJANPRIME/index.m3u8
+https://samitaorigin.tangotv.in/MANORANJANPRIME/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan Grand
-https://mumt02.tangotv.in/MANORANJANGRAND/index.m3u8
+https://streams.tangotv.in/MANORANJANGRAND/ORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Movieplex
 https://mumt04.tangotv.in/MOVIEPLEX/index.m3u8
 
-
-
+#EXTINF:-1 tvg-logo="" group-title="Tango TV",Bansal News
+https://mumt07.tangotv.in/zHjX9OFlBANSALNEWS/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Bharat 24
 https://streams.tangotv.in/BHARAT24/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",India TV
@@ -1618,6 +1620,8 @@ https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 https://mumt05.tangotv.in/87NeALx2AASTHA/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Astha Bhajan
 https://mumt05.tangotv.in/87NeALx2AASTHABHAJAN/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Tango TV",Atma Chintpurni Live
+https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png" group-title="Tango TV",Bhakti Sagar
 https://mumt05.tangotv.in/BHAKTISAGAR/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Darshan_24.png" group-title="Tango TV",Darshan 24
@@ -1646,6 +1650,9 @@ https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
 https://mumt04.tangotv.in/SUBHARTITV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Vedic
 https://mumt05.tangotv.in/87NeALx2VEDIC/index.m3u8
+
+
+
 
 
 =================================================================== Temp ================================================================================================
@@ -6081,10 +6088,11 @@ https://shemaroo.keralive.workers.dev/du_kids/du_kids_1080/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="Shemaroo",Shemaroo TV
-https://mumt02.tangotv.in/SHEMAROOTV/index.m3u8
+https://samitaorigin.tangotv.in/SHEMAROOTV/SAMITAORIGIN/index.m3u8
 #https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Shemaroo",Shemaroo Umang
-https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8
+https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
+#https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Shemaroo",Shemaroo Josh
 https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8
 
@@ -6101,6 +6109,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62d1a58e5206
 
 #EXTINF:-1 tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRFGN/Web/thumbnail/logo_web.png" group-title="Shemaroo",Shemaroo FilmiGaane
 https://smr-runntv-flmgn.cdn.runn.tv/shemaroo/stream/smrfgn/manifest/2.m3u8
+
 
 
 ======================================================================= SKY GO==================================================================================================
@@ -8059,9 +8068,10 @@ https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 ======================================================== Business News ===========================================================================================================
 
 #EXTINF:0, tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/400/-/ET_Now.png" group-title="Business News",ET Now
-https://damso2e2yhynu.cloudfront.net/master.m3u8
+https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8
+
 #EXTINF:0, tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/400/-/ET_Now_Swadesh.png" group-title="Business News",ET Now Swadesh
-https://d32gxr3r1ksq2p.cloudfront.net/master.m3u8
+https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8
 
 #EXTINF:0, tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA5100021WP_20240131T032221SQUARE.png_20240131032222.png" group-title="Business News",Bloomberg TV
 https://dcfcae89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9CbG9vbWJlcmdUVl9ITFM/playlist.m3u8
@@ -8794,6 +8804,19 @@ https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/
 
 
 
+#EXTINF:-1 tvg-logo="" group-title="English Movies",Free Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="English Movies",Free Movies 10 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="English Movies",Free Movies 10 Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="English Movies",Free Movies 10 Romantic
+https://n-121-11.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="English Movies",Free Movies 10 Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="" group-title="English Movies", Lionsgate Network
 https://aka-live1050.delivery.roku.com/356588e6-ed76-4c21-9d31-d37a12ca86ed/t2-origin/out/v1/live.m3u8 
 
@@ -9041,7 +9064,8 @@ https://samacar.hk.harekrsnatv.com/harekrsna/tv/chunks.m3u8
 https://newsliveindia.com:4433/bhaktidhara/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://bhaktiplay.com/images/icons/logo.png" group-title="Devotional",Bhakti Play
-https://qn-01273-mum-2-07-1---7247-gbsv.http.global.dns.qwilted-cds.cqloud.com/OTM/OTM_BhaktiFlix-SCTE_CDN/playlist.m3u8
+https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8
+#https://qn-01273-mum-2-07-1---7247-gbsv.http.global.dns.qwilted-cds.cqloud.com/OTM/OTM_BhaktiFlix-SCTE_CDN/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Shri_Shyam_TV.png" group-title="Devotional",Sri Shyam TV
@@ -9345,7 +9369,7 @@ https://ptc.cdn.runn.tv/ptc_newsCDN/master/ptc_news/1080p/playlist.m3u8
 #https://mumt02.tangotv.in/PTCNEWS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FsQVvSKJ/PTC-CHAKDE.png" group-title="PTC",PTC Chakde
-https://mumt02.tangotv.in/PTCCHAKDE/index.m3u8
+https://samitaorigin.tangotv.in/PTCCHAKDE/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8cGJ2hb8/PTC-SIMRAN.jpg" group-title="PTC",PTC Simran
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
@@ -9624,7 +9648,7 @@ https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 #EXTINF:0, tvg-logo="" group-title="Local News",Abc News
 https://live.abcnews.media/abcnews/abcnews/index.m3u8
 #EXTINF:0, tvg-logo="" group-title="Local News",Bansal News
-	https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8
+https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8
 #EXTINF:0, tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bharat-express-1732294980651.png" group-title="Hindi News",Bharat Express
 https://stream1.livebox.co.in/VCAREhls/live.m3u8
 #https://stream.ottlive.co.in/bharatexpress/index.m3u8
