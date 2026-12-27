@@ -1430,6 +1430,8 @@ https://streams.tangotv.in/MHONENEWS/ORIGIN/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3MHONEDILSE/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",MH1 Movies
 https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Tango TV",MH1 Shraddha
+https://samitaorigin.tangotv.in/MHONESHRADDHA/SAMITAORIGIN/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Tango TV",Movie Punjab
@@ -4604,8 +4606,8 @@ https://amg16109-shgliving-amg16109c1-lg-in-2094.playouts.now.amagi.tv/playlist/
 
 
 
-
-
+#EXTINF:-1 tvg-logo="" group-title="LG TV",NH Namo
+https://vglivessai.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c5e8ee47-52d3-4629-9d93-99e1d4c8df46/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/bhakti-play/logo/Bhakti_Play_Logo_400x200.png" group-title="LG TV",BHAKTI-PLAY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 alex/8875 Safari/537.36
@@ -5929,7 +5931,9 @@ https://amg01864-amg01864c1-samsung-in-3266.playouts.now.amagi.tv/playlist/amg01
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900027S7_20261013T051753SQUARE.png" group-title="Samsung TV",Aashirwad TV
 https://dn4ljckqdn6h9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8glmqdhl5qd67/vglive-sk-868063/v1/019ed421ec3215fc60e916b474e5b8/019ed42e04231ea540a8171c8e8017/playlist.m3u8?ads.ads_cdn=cf&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT
+#https://nhstudio-samsung.vgcdn.net/vglive-sk-868063/v1/019ed421ec3215fc60e916b474e5b8/019ed42e04231ea540a8171c8e8017/playlist.m3u8
 #https://jmp2.uk/stvp-IN3900027S7
+
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD13000053R_20241024T054024SQUARE.png" group-title="Samsung TV",Divya
 https://cc-bbm8etf5o08pz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bbm8etf5o08pz/Live/Divya_Samsung/playlist.m3u8
@@ -5946,6 +5950,7 @@ https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN30009003_20260623T014742SQUARE.png" group-title="Samsung TV",Dharma Live
 https://cc-a8q0jnl3p75g9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a8q0jnl3p75g9/v1/channel/DharmaLIVE/DharmaLIVE_m.m3u8
 #https://jmp2.uk/stvp-IN30009003
+
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900002KB_20260623T014801SQUARE.png" group-title="Samsung TV",E24
 https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
@@ -9040,9 +9045,10 @@ https://cc-4bl3meekcb3xc.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 
 #EXTINF:0, tvg-logo="" group-title="Devotional",NH Namo
 https://vglivessai.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c5e8ee47-52d3-4629-9d93-99e1d4c8df46/playlist.m3u8
+
 #EXTINF:0, tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/swastik-1775043332365.jpg" group-title="Devotional",Swastik Stories
 https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
-
+#https://amg14122-amg14122c1-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14122-amg14122c1-amgplt0173/playlist.m3u8
 
 
 #EXTINF:0, tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900027S7_20260812T010925SQUARE.png" group-title="Devotional",Aashirvad TV
@@ -9062,6 +9068,10 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/40f46fa036df45ee9d28b6eda42eb27c/in
 http://divyaloktv.livebox.co.in/divyaloktvhls/divyaloktvchannel.m3u8
 #EXTINF:0, tvg-logo="https://s3.ap-south-1.amazonaws.com/media.playboxtv.in/content/liveTv/376927479.jpeg" group-title="Devotional",Hare Krsna
 https://samacar.hk.harekrsnatv.com/harekrsna/tv/chunks.m3u8
+#EXTINF:0, tvg-logo="" group-title="Devotional",Hare Krsna Pravachan
+https://dcn72a38509t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkpravachan/HKTV/HKPravachan/playlist.m3u8
+#EXTINF:0, tvg-logo="" group-title="Devotional",Hare Krsna Music
+https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhakti_Dhara.png" group-title="Devotional",Bhakti Dhara
