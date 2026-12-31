@@ -1349,17 +1349,17 @@ https://mumt03.tangotv.in/Dsly5z3HBFLIX/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Big Magic
 https://mumt05.tangotv.in/87NeALx2BIGMAGIC/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Tango TV",India Talkies
-https://mumt01.tangotv.in/INDIATALKIES/index.m3u8
+https://samitaorigin.tangotv.in/INDIATALKIES/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Tango TV",Hollywood B&W Classics
 https://mumt01.tangotv.in/O5aw8Zn3HollywoodBW/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NFYY1.png?lock=720x540" group-title="Tango TV",Pasand TV
-https://mumt01.tangotv.in/PASANDTV/index.m3u8
+https://samitaorigin.tangotv.in/PASANDTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/OscarMoviesBhojpuri.in.png" group-title="Hindi Movies",Oscar Movies Bhojpuri
 https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8
-
+#https://samitaorigin.tangotv.in/OSCARMOVIESBHOJPURI/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hi_Dost.png" group-title="Tango TV",Hi Dost
 https://samitaorigin.tangotv.in/HIDOST/SAMITAORIGIN/index.m3u8
@@ -1537,9 +1537,10 @@ https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
 #https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",DD National HD
-https://mumt01.tangotv.in/DDNATIONALHD/index.m3u8
+https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png" group-title="Tango TV",DD News
-https://mumt04.tangotv.in/DDNEWS/index.m3u8
+https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Manoranjan TV
 https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
