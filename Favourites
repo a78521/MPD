@@ -8891,21 +8891,26 @@ https://techtraveleat.in/stream.m3u8?id=youlookaction
 #EXTVLCOPT:http-referrer="https://bhoomtv.me/"
 #KODIPROP:inputstream.adaptive.http-referrer="https://bhoomtv.me/"
 https://techtraveleat.in/stream.m3u8?id=comedyplus
+#https://s11host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playout/amg02042/amg02042c36/amgplt0096/amgplt0096.m3u8?ads.cdnhost=s11host5.localnow.api.cms.amdvids.com&ads.playbackid=421B7C8F-0DF8-4769-BF8F-F79DD74C31E8&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=421B7C8F-0DF8-4769-BF8F-F79DD74C31E8&ads.n4=content_name&ads.v4=Comedy%20Plus&ads.n21=network_name&ads.v21=comedy-plus&ads.n22=channel_title&ads.v22=Comedy
+
 
 #EXTINF:0, tvg-logo="" group-title="English Movies",Romance Plus
 #EXTVLCOPT:http-referrer="https://bhoomtv.me/"
 #KODIPROP:inputstream.adaptive.http-referrer="https://bhoomtv.me/"
 https://techtraveleat.in/stream.m3u8?id=romanceplus
+#https://amg02042-amg02042c35-hp-us-11060.playouts.now.amagi.tv/playlist/amg02042-ottstudiofast-romanceplusta-hpus/playlist.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="English Movies",VHS Plus
 #EXTVLCOPT:http-referrer="https://bhoomtv.me/"
 #KODIPROP:inputstream.adaptive.http-referrer="https://bhoomtv.me/"
 https://techtraveleat.in/stream.m3u8?id=vhsplus
+#https://amg02042-amg02042c34-hp-us-11059.playouts.now.amagi.tv/playlist/amg02042-ottstudiofast-vhsplusta-hpus/playlist.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="English Movies",Western Plus
 #EXTVLCOPT:http-referrer="https://bhoomtv.me/"
 #KODIPROP:inputstream.adaptive.http-referrer="https://bhoomtv.me/"
 https://techtraveleat.in/stream.m3u8?id=westernplus
+#https://amg02042-ottstudio-amg02042c8-hp-us-10730.playouts.now.amagi.tv/playlist/amg02042-ottstudiofast-westernsplus-hpus/playlist.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="English Movies",Horror Plus
 #EXTVLCOPT:http-referrer="https://bhoomtv.me/"
@@ -9030,7 +9035,7 @@ https://d1i2c9u9bg7ji9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:0, tvg-logo="" group-title="Hindi Entertainment",Raj Pariwar
 #KODIPROP:inputstream.adaptive.http-referrer="https://bhoomtv.me/"
-https://raj-network.keralive.workers.dev/hlslive/Admin/px08241089/live/Raj_Pariwar/chunklist_1.m3u8
+https://vissa-tv.keralive.workers.dev/hlslive/Admin/px08241089/live/Raj_Pariwar/master_1.m3u8
 
 #EXTINF:0, tvg-logo="https://s3.ap-south-1.amazonaws.com/media.playboxtv.in/content/liveTv/PBha-10598.jpg" group-title="Hindi Entertainment",Dabangg
 
