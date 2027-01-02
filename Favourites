@@ -1498,6 +1498,8 @@ https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Anjan TV
 https://samitaorigin.tangotv.in/ANJANTV/SAMITAORIGIN/index.m3u8
+#https://mumt06.tangotv.in/qYyB8fXVANJANTV/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Pasand TV
 https://mumt01.tangotv.in/O5aw8Zn3PASANDTV/index.m3u8
 
@@ -1528,7 +1530,8 @@ https://mumt04.tangotv.in/m18aqlK4PTCPUNJABIGOLD/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Apna Punjab
-https://mumt03.tangotv.in/APNAPUNJAB/index.m3u8
+https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Andy Haryana
 https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Pitaara
@@ -1643,17 +1646,17 @@ https://mumt05.tangotv.in/87NeALx2AASTHABHAJAN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Atma Chintpurni Live
 https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png" group-title="Tango TV",Bhakti Sagar
-https://mumt05.tangotv.in/BHAKTISAGAR/index.m3u8
+https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Darshan_24.png" group-title="Tango TV",Darshan 24
-https://mumt05.tangotv.in/DARSHAN24/index.m3u8
+https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png" group-title="Tango TV",Dharm Sandesh
-https://mumt05.tangotv.in/DHARMSANDESH/index.m3u8
+https://mumt05.tangotv.in/87NeALx2DHARMSANDESH/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png" group-title="Tango TV",Disha TV
 https://mumt04.tangotv.in/DISHATV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Divya TV
-https://mumt05.tangotv.in/DIVYA/index.m3u8
+https://mumt05.tangotv.in/87NeALx2DIVYA/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c4ItNkB.png" group-title="Tango TV",Fateh TV
-https://mumt05.tangotv.in/FATEHTV/index.m3u8
+https://mumt05.tangotv.in/87NeALxFATEHTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE/images/LOGO_HD/image.png" group-title="Tango TV",Paras Gold
 https://mumt04.tangotv.in/PARASGOLD/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Sadhna TV
@@ -1671,8 +1674,8 @@ https://mumt04.tangotv.in/SUBHARTITV/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Tango TV",Vedic
 https://mumt05.tangotv.in/87NeALx2VEDIC/index.m3u8
 
-
-
+#EXTINF:-1 tvg-logo="" group-title="Tango TV",Amrit Gurbani
+https://mumt04.tangotv.in/m18aqlK4AMRITGURBANI/index.m3u8
 
 
 =================================================================== Temp ================================================================================================
@@ -2176,6 +2179,7 @@ https://techtraveleat.in/leo/live.m3u8?id=3384&format=.m3u8
 #EXTVLCOPT:http-referrer="https://techtraveleat.in"
 #KODIPROP:inputstream.adaptive.http-referrer="https://techtraveleat.in"
 https://techtraveleat.in/leo/live.m3u8?id=3401&format=.m3u8
+
 
 
 =======================================Jio DD=======================================
@@ -4045,125 +4049,127 @@ https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 ================================================ Distro TV =======================================================================================================================
 
 #EXTINF:-1 tvg-id="abp-news" tvg-logo="https://a.jsrdn.com/hls/23011/abp-news/poster_20250207_190217.jpg" group-title="Distro TV",ABP News
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/abp-news/master.m3u8
+
 
 #EXTINF:-1 tvg-id="aaj-ki-khabar" tvg-logo="https://a.jsrdn.com/hls/23215/aaj-ki-khabar/poster_20250401_175429.jpg" group-title="Distro TV",Aaj Ki Khabar
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/aaj-ki-khabar/index.m3u8
+
 
 #EXTINF:-1 tvg-id="news-nation" tvg-logo="https://a.jsrdn.com/hls/23184/news-nation/poster_20240807_231556.jpg" group-title="Distro TV",News Nation
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/news-nation/index.m3u8
+
 
 #EXTINF:-1 tvg-id="tv9-bharatvarsh" tvg-logo="https://a.jsrdn.com/hls/23129/tv9-bharatvarsh/poster_20250813_011815.jpg" group-title="Distro TV",TV9 Bharatvarsh
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/tv9-bharatvarsh/main.m3u8
+
 
 #EXTINF:-1 tvg-id="times-now-navbharat" tvg-logo="https://a.jsrdn.com/hls/22979/times-now-navbharat/poster_20220616_170355.jpg" group-title="Distro TV",Times Now Navbharat
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/times-now-navbharat/master.m3u8
+
 
 
 #EXTINF:-1 tvg-id="bharat-24" tvg-logo="https://a.jsrdn.com/hls/23215/bharat-24/poster_20250611_203136.jpg" group-title="Distro TV",Bharat 24
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bharat-24/index.m3u8
+
 #EXTINF:-1 tvg-id="living-india-news" tvg-logo="https://a.jsrdn.com/hls/23196/living-india-news/poster_20250317_183547.jpg" group-title="Distro TV",Living India News
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/living-india-news/index.m3u8
+
 #EXTINF:-1 tvg-id="sudarshan-news" tvg-logo="https://a.jsrdn.com/hls/22994/sudarshan-news/poster_20241127_215401.jpg" group-title="Distro TV",Sudarshan News
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/sudarshan-news/index.m3u8
+
 #EXTINF:-1 tvg-id="vande-bharat-news" tvg-logo="https://a.jsrdn.com/hls/23215/vande-bharat-news/poster_20250429_224257.png" group-title="Distro TV",Vande Bharat News
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/vande-bharat-news/index.m3u8
+
 #EXTINF:-1 tvg-id="india-daily-24x7" tvg-logo="https://a.jsrdn.com/hls/23225/india-daily-24x7/poster_20251006_164851.png" group-title="Distro TV",India Daily 24x7
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/india-daily-24x7/index.m3u8
+
 
 
 #EXTINF:-1 tvg-id="mirror-now" tvg-logo="https://a.jsrdn.com/hls/22979/mirror-now/poster_20220617_172649.jpg" group-title="Distro TV",Mirror Now
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mirror-now/master.m3u8
+
 #EXTINF:-1 tvg-id="news9live" tvg-logo="https://a.jsrdn.com/hls/23129/news9live/poster_20250805_182640.jpg" group-title="Distro TV",News9Live
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/news9live/main.m3u8
+
 #EXTINF:-1 tvg-id="wion-world-is-one-news" tvg-logo="https://a.jsrdn.com/hls/22975/wion-world-is-one-news/poster_20210608_192357.jpg" group-title="Distro TV",WION
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/wion-world-is-one-news/index.m3u8
+
 
 
 
 #EXTINF:-1 tvg-id="abp-ganga" tvg-logo="https://a.jsrdn.com/hls/23011/abp-ganga/poster_20220103_192041.jpg" group-title="Distro TV",ABP Ganga
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/abp-ganga/master.m3u8
+
 #EXTINF:-1 tvg-id="abp-sanjha" tvg-logo="https://a.jsrdn.com/hls/23011/abp-sanjha/poster_20220111_181855.jpg" group-title="Distro TV",ABP Sanjha
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/abp-sanjha/master.m3u8
+
 
 
 
 #EXTINF:-1 tvg-id="9xm" tvg-logo="https://a.jsrdn.com/hls/23111/9xm/poster_20240521_223853.jpg" group-title="Distro TV",9XM
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/9xm/master.m3u8
+
 #EXTINF:-1 tvg-id="9x-jalwa" tvg-logo="https://a.jsrdn.com/hls/23111/9x-jalwa/poster_20230328_212825.jpg" group-title="Distro TV",9X Jalwa
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/9x-jalwa/master.m3u8
+
 
 #EXTINF:-1 tvg-id="yrf-music" tvg-logo="https://a.jsrdn.com/hls/23146/yrf-music/poster_20240322_175609.jpg" group-title="Distro TV",YRF Music
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/yrf-music/master.m3u8
+
 #EXTINF:-1 tvg-id="saga-music" tvg-logo="https://a.jsrdn.com/hls/23146/saga-music/poster_20240322_183946.jpg" group-title="Distro TV",Saga Music
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/saga-music/master.m3u8
+
 #EXTINF:-1 tvg-id="haryana-beat" tvg-logo="https://a.jsrdn.com/hls/22994/haryana-beat/poster_20241127_212959.jpg" group-title="Distro TV",Haryana Beat
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/haryana-beat/index.m3u8
+
 
 #EXTINF:-1 tvg-id="balle-balle" tvg-logo="https://a.jsrdn.com/hls/23060/balle-balle/poster_20220718_170813.png" group-title="Distro TV",Balle Balle
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/balle-balle/index.m3u8
+
 #EXTINF:-1 tvg-id="punjabi-hits" tvg-logo="https://a.jsrdn.com/hls/23196/punjabi-hits/poster_20250317_183336.jpg" group-title="Distro TV"",Punjabi Hits
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/punjabi-hits/index.m3u8
+
 #EXTINF:-1 tvg-id="tabbar-hits" tvg-logo="https://a.jsrdn.com/hls/23196/tabbar-hits/poster_20250317_183451.jpg" group-title="Distro TV",Tabbar Hits
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/tabbar-hits/index.m3u8
+
 
 #EXTINF:-1 tvg-id="global-punjab-tv" tvg-logo="https://a.jsrdn.com/hls/22994/global-punjab-tv/poster_20240604_233918.png" group-title="Distro TV",Global Punjab TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/global-punjab-tv/index.m3u8
+
 #EXTINF:-1 tvg-id="world-punjabi-tv" tvg-logo="https://a.jsrdn.com/hls/23215/world-punjabi-tv/poster_20250813_195454.jpg" group-title="Distro TV",World Punjabi Tv
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/world-punjabi-tv/index.m3u8
+
 #EXTINF:-1 tvg-id="prime-asia-tv" tvg-logo="https://a.jsrdn.com/hls/23049/pitaara-tv/poster_20220404_171744.jpg" group-title="Distro TV",Pitaara TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/pitaara-tv/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="britasiatv" tvg-logo="https://a.jsrdn.com/hls/22693/britasiatv/poster_20240521_222659.png" group-title="Distro TV",Brit AsiaTV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/britasiatv/master.m3u8
+
 #EXTINF:-1 tvg-id="prime-asia-tv" tvg-logo="https://a.jsrdn.com/hls/23215/prime-asia-tv/poster_20251125_201230.jpg" group-title="Distro TV",Prime Asia Tv
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/prime-asia-tv/index.m3u8
+
 #EXTINF:-1 tvg-id="the-unmute" tvg-logo="https://a.jsrdn.com/hls/23215/the-unmute/poster_20250401_185247.jpg" group-title="Distro TV",The Unmute
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/the-unmute/index.m3u8
+
 
 #EXTINF:-1 tvg-id="bollywood-classic" tvg-logo="https://a.jsrdn.com/hls/23077/bollywood-classic/poster_20220801_200456.jpg" group-title="Distro TV",Bollywood Classic
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bollywood-classic/manifest.m3u8
+
 #EXTINF:-1 tvg-id="bollywood-hd" tvg-logo="https://a.jsrdn.com/hls/23077/bollywood-hd/poster_20240521_223612.jpg" group-title="Distro TV",Bollywood HD
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bollywood-hd/manifest.m3u8
+
 #EXTINF:-1 tvg-id="bollywood-masala" tvg-logo="https://a.jsrdn.com/hls/23142/bollywood-masala/poster_20240213_192944.png" group-title="Distro TV",Bollywood Masala
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bollywood-masala/index.m3u8
+https://lamhas.net/bollywoodmasala/index.m3u8
 
 
 
 #EXTINF:-1 tvg-id="arre" tvg-logo="https://a.jsrdn.com/hls/22982/arre/poster_20210827_071719.png" group-title="Distro TV",Arré
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/arre/master.m3u8
+
 #EXTINF:-1 tvg-id="green-chillies-tv" tvg-logo="https://a.jsrdn.com/hls/23179/green-chillies-tv/poster_20240627_214356.png" group-title="Distro TV",Green Chillies TV- Zindagi ka Tadka!
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/green-chillies-tv/playlist.m3u8
+
 
 
 #EXTINF:-1 tvg-id="kids-tv-india" tvg-logo="https://a.jsrdn.com/hls/23088/kids-tv-india/poster_20230518_164234.jpg" group-title="Distro TV",Kids TV India - Nursery Rhymes and Baby Songs
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/kids-tv-india-nursery-rhymes-and-baby-songs/master.m3u8
+
 
 
 
 #EXTINF:-1 tvg-id="4k-travel-tv" tvg-logo="https://a.jsrdn.com/hls/23064/4k-travel-tv/poster_20220531_183816.jpg" group-title="Distro TV",4K TRAVEL TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/4k-travel-tv/manifest.m3u8
+
 #EXTINF:-1 tvg-id="dronetv" tvg-logo="https://a.jsrdn.com/hls/23176/dronetv/poster_20240521_191238.png" group-title="Distro TV",DroneTV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/dronetv/playlist.m3u8
+
 
 
 
 
 #EXTINF:-1 tvg-id="swar-shree" tvg-logo="https://a.jsrdn.com/hls/22994/swar-shree/poster_20210928_174619.jpg" group-title="Distro TV",Swar Shree
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/swar-shree/index.m3u8
+
 #EXTINF:-1 tvg-id="hare-krsna" tvg-logo="https://a.jsrdn.com/hls/22994/hare-krsna/poster_20211123_183252.jpg" group-title="Distro TV",Hare Krsna
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/hare-krsna/master.m3u8
+
 #EXTINF:-1 tvg-id="sanmarg-tv" tvg-logo="https://a.jsrdn.com/hls/23191/sanmarg-tv/poster_20240910_205357.jpg" group-title="Distro TV",SANMARG TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/sanmarg-tv/master.m3u8
+
 #EXTINF:-1 tvg-id="kalyan-tv" tvg-logo="https://a.jsrdn.com/hls/22994/kalyan-tv/poster_20231017_223758.jpg" group-title="Distro TV",Kalyan TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/kalyan-tv/index.m3u8
+
 #EXTINF:-1 tvg-id="lakshya-tv" tvg-logo="https://a.jsrdn.com/hls/22994/lakshya-tv/poster_20231017_222841.jpg" group-title="Distro TV",Lakshya TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/lakshya-tv/index.m3u8
+
+#EXTINF:-1 tvg-id="willow-sports" tvg-logo="" group-title="Distro TV",Cowboy+ Sports
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 
 #EXTINF:-1 tvg-id="willow-sports" tvg-logo="https://a.jsrdn.com/hls/23197/willow-sports/poster_20241003_234951.jpg" group-title="Distro TV",Willow Sports
 https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8
-
-
+#EXTINF:-1 tvg-id="willow-sports" tvg-logo="" group-title="Distro TV",Flo Racing
+https://amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv/playlist/amg02278-flosports-floracing24x7-distrotvus/playlist.m3u8
 
 ================================================ Dangalplay =======================================================================================================================
 
@@ -4223,6 +4229,8 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/index.m3u8
 #EXTINF:0, tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/72497220DD_SAHYADRI_New_Logo_1600X900.webp" group-title="Doordarshan",DD Sahyadri 
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
+#EXTINF:0, tvg-logo="" group-title="Doordarshan",DD Ayush
+https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
 
 
 
@@ -8078,6 +8086,9 @@ https://nn-khabriyatv.originein.in/nntv/national/master_nnna_khabriyatv.m3u8
 #EXTINF:0, tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900001YE_20260623T015508SQUARE.png" group-title="Hindi News",News 24
 https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8
 
+#EXTINF:0, tvg-logo="" group-title="Hindi News",News Nation 18
+https://newsnation18.akamaized.net/newsnation18/master.m3u8
+
 #EXTINF:0, tvg-logo="" group-title="Hindi News",IBC 24
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
 #EXTINF:0, tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1335619945BHARAT__24__TVW______720x405.webp" group-title="Hindi News",Bharat 24
@@ -8098,6 +8109,8 @@ https://ott.livelegitpro.in/sudarshannews/sudarshannews/index.m3u8
 
 #EXTINF:0, tvg-logo="" group-title="Hindi News",Amar Ujala
 
+#EXTINF:0, tvg-logo="" group-title="Hindi News",Awaaz India
+https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 
 #EXTINF:0, tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1950289883LOGO_16.9" group-title="Hindi News",Hindi Khabar
 https://stream.ottlive.co.in/hindikhabar/tracks-v1a1/mono.m3u8
@@ -8760,6 +8773,7 @@ https://cc-u6hadnoh0u6td.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Hindi Movies",Alright!
 https://supflm.cdn.runn.tv/ruskmedia/stream/alrght/playlist.m3u8
 #https://neotv-ruskmedia.cdn.runn.tv/ruskmedia/stream/alrght/playlist.m3u8
+#https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Hindi Movies",Xumo Bollywood Cinema
 https://dbrb49pjoymg4.cloudfront.net/10001/99991756/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991756
@@ -9058,6 +9072,8 @@ https://aegis-cloudfront-1.tubi.video/8b127a5b-3054-4f39-93a2-1c4aab9ef5ff/playl
 
 ======================================================== Hindi Entertainment ===========================================================================================================
 
+#EXTINF:0, tvg-logo="" group-title="Hindi Entertainment",Sony Max
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8 
 
 #EXTINF:0, tvg-logo="" group-title="Hindi Entertainment",Colors USA
 #EXTVLCOPT:http-referrer="hhttps://bhoomtv.me/"
@@ -9122,6 +9138,10 @@ https://d1mbzned5sqs2u.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:0, tvg-logo="" group-title="Hindi Entertainment",Anjan TV
 https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8 
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Hindi Entertainment",Kadak
+https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+
 ======================================================== Devotional ===========================================================================================================
 
 #EXTINF:0, tvg-logo="https://s3.ap-south-1.amazonaws.com/media.playboxtv.in/content/liveTv/PBha-10610.jpg" group-title="Devotional",Sanskar TV
@@ -11512,6 +11532,9 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IQ2n0WY.png" group-title="Yupp TV",Star Bharat
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8
 #https://manatv.akamaized.net/120723/smil:lifeokuk.smil/playlist.m3u8
+#https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
+#https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
 
 #EXTINF:-1 tvg-logo="" group-title="Yupp TV",Colors APAC
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
@@ -11540,6 +11563,8 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jalwa/dash_fta/9X_Jalwa.mpd
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/boogle-bollywood.png" group-title="Yupp TV",Boogle Bollywood
 https://yuppparoriglin.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/haryanvi-hits.png" group-title="Yupp TV",Haryanvi Hits
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:haryanvihits.smil/playlist.m3u8
 
@@ -11558,6 +11583,11 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjalwa.smil/playlist.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="" group-title="Yupp TV",Anand TV
+https://indianews-yupp.vgcdn.net/anandtv/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Yupp TV",Aaj Ki Khabar
+https://indianews-yupp.vgcdn.net/aajkikhabar/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/lnnuqu.png" group-title="Yupp TV",Republic Bharat
 https://d1rc86nwwc9fag.cloudfront.net/out/v1/vglive-sk-561573/534f6684a9824ef894260909ab46b4f1/main_1.m3u8
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/usnsgu.png" group-title="Yupp TV",Republic TV
@@ -11573,7 +11603,8 @@ https://d1taaads3ztvmu.cloudfront.net/120723/smil:ndtvgoodtimes.smil/chunklist_b
 #https://d2gvyg6lvauoko.cloudfront.net/230226/ndtvgoodtimes/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ddsklc.png" group-title="Yupp TV",NDTV Profit
 https://yuppparoriglin.akamaized.net/181224/smil:ndtvprofit.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
+#EXTINF:-1 tvg-logo="" group-title="Yupp TV",Astro Tech
+https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mphzpu.png" group-title="Yupp TV",ABP News
 https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
@@ -11606,6 +11637,8 @@ https://vglivessai.akamaized.net/ptnr-yupptv/title-GTC_Punjabi/in/v1/manifest/61
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:krishnavani.smil/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/yupptv-veda.png" group-title="Yupp TV",Yupp TV Veda
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:yupptvveda1.smil/chunklist.m3u8
+#https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
 #EXTINF:-1 tvg-logo="ttps://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hare-krishna-tv.png" group-title="Yupp TV",Hare Krishna TV
 https://yuppparoriglin.akamaized.net/181224/smil:harekrishna.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/lakshyatv.png" group-title="Yupp TV",Lakshya TV HD
@@ -11615,7 +11648,7 @@ https://yuppparoriglin.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hd
 https://yuppparoriglin.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/songdew.png" group-title="Yupp TV",Songdew TV
 https://yuppparoriglin.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
+#https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/parvasi-tv-hd.png" group-title="Yupp TV",Pravasi HD
 https://yuppparoriglin.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
