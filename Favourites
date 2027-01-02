@@ -98,6 +98,10 @@ https://raw.githubusercontent.com/a78521/Channels/refs/heads/main/Nat%20Geo%20Wi
 
 ========================================================= CBS ===========================================================================================================
 
+
+#EXTINF:-1 tvg-logo="" group-title="CBS",CBS News
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsBayArea.us.png" group-title="CBS",CBS News Bay Area
 https://jmp2.uk/plu-5eb1afb21486df0007abc57c.m3u8
 
@@ -122,6 +126,7 @@ https://jmp2.uk/plu-60fb299b79498900070b29e0.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsMinnesota.us.png" group-title="CBS",CBS News Minnesota
 https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CBSNewsNewYork.us.png" group-title="CBS",CBS News New York
 https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
@@ -3306,6 +3311,9 @@ http://88.212.7.14/live/travel_xp_4k/index.m3u8
 https://cc-0eowrlibr9f50.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0eowrlibr9f50/BRJW/Amagi/Samsung/Fireplace_4K_SONO20_US/Fireplace_4K_SONO20.m3u8
 #https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69ddbefb8506d00def01bcd5
 
+#EXTINF:-1 tvg-logo="" group-title="Ambiance",Fireplace
+https://amg00346-vizioinc-oando1-vizious-nbl3v.amagi.tv/ts-us-e2-n2/playlist/amg00346-vizioinc-oando1-vizious/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Ambiance",Fish Tank
 
 
@@ -3314,7 +3322,8 @@ https://d2u685l6ogqukw.cloudfront.net/playlist_1920x1080.m3u8
 #https://d2u685l6ogqukw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gk6fn6n13b6a1/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.consent=%7BTC_STRING
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700012OU_20250610T001107SQUARE.png" group-title="Ambiance",Ocean Vibes
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-j8l68sqtjf8kc.m3u8
+https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
+#https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-j8l68sqtjf8kc.m3u8
 #https://d16r2z0d3scka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-9qu9nc4iscqzc/SONOS45.m3u8?ads.ads_cdn=cf&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.consent=%7BTC_STRING
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1800011SF_20260528T054108SQUARE.png" group-title="Ambiance",Island Vibes
@@ -3491,6 +3500,19 @@ https://mediapackage-ptgn-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 tvg-logo="'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/CBeebies_logo_with_outline.svg/1200px-CBeebies_logo_with_outline.svg.png" group-title="BBC",BBC 4 Cbeebies
 
 
+#EXTINF:-1 tvg-logo="" group-title="BBC",BBC Drama Classics
+https://linear-938.frequency.stream/dist/lg-us/938/hls/master/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="BBC",BBC Earth
+https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
+#https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist1080p.m3u8
+
+#EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.L_TxZG5cJwNXuQhAOteFCgAAAA?pid=Api&P=0&h=220" group-logo="https://pngimg.com/d/amazon_PNG18.png" group-title="BBC", BBC Entertainment
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=de6c62edc50564a1bcd57bd452e00dec:5587a0221df02bc10bcc80f8fc1fe5f4
+https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/nnhx4xadfk/out/v1/b716a65abc9d41cb8330ac655c098106/cenc.mpd?encoding=segmentBase
 
 
 #EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP._2P17CH7utW-IubLX2u_YgAAAA?pid=Api&P=0&h=220" group-logo="https://pngimg.com/d/amazon_PNG18.png" group-title="BBC", BBC First
@@ -3498,15 +3520,15 @@ https://mediapackage-ptgn-source.fullscreen.nz/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=7dc3abc5027b234af5af237d9ba1fb16:2542140d96078c87eca2a2b2fd7529aa
 https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/out/v1/c622abb40a8143d08135f5d8a5fccdc9/cenc.mpd?encoding=segmentBase
 
-#EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.L_TxZG5cJwNXuQhAOteFCgAAAA?pid=Api&P=0&h=220" group-logo="https://pngimg.com/d/amazon_PNG18.png" group-title="BBC", BBC Entertainment
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=de6c62edc50564a1bcd57bd452e00dec:5587a0221df02bc10bcc80f8fc1fe5f4
-https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/nnhx4xadfk/out/v1/b716a65abc9d41cb8330ac655c098106/cenc.mpd?encoding=segmentBase
+
 
 #EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.QHqPenlpVkwUCg5MtJpskQAAAA?pid=Api&P=0&h=180" group-logo="https://tse3.mm.bing.net/th/id/OIP.JBLT_MlcqEAEtVXfrT0hLwAAAA?pid=Api&P=0&h=180" group-title="BBC", BBC Lifestyle
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=58b949986ed13294bc01b0f330abc527:23e8c5f2fe202906ac2d6554d9527299
-https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd	
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="BBC",BBC News
+https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.ctfassets.net/xjuw11dfold3/7D9R6Lt76cBTPyRRpV9eit/64aba6ff966a6b286cbadd55aaf2d0ab/BBC-client-logo-256x256.png" group-logo="https://pngimg.com/d/amazon_PNG18.png" group-title="BBC", BBC Treasures
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3517,22 +3539,16 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/aczgdiuxsu/
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IlIPwWV.png" group-title="BBC",BBC Impossible
 https://bbc-impossible-1-us.xumo.wurl.tv/4300.m3u8
 
-
-#EXTINF:-1 tvg-logo="" group-title="BBC",BBC News
-https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="BBC",BBC Kids
 https://dmr1h4skdal9h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-msbj6srh7nhug/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BBC",BBC Drama
-https://linear-938.frequency.stream/dist/lg-us/938/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BBC",BBC Earth
-https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
-#https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-#https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist1080p.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="BBC",BBC Silent Witness New Tricks
+https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="BBC",BBC Top Gear
 https://amg00793-bbcstudios-amg00793c4-lg-us-2527.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8min-lgus/playlist.m3u8
 #https://amg00793-amg00793c5-firetv-us-4068.playouts.now.amagi.tv/playlist1080-tp.m3u8
-#EXTINF:-1 tvg-logo="" group-title="BBC",BBC Silent Witness New Tricks
-https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
+
 
 
 ================================================== Canada ===============================================================================================================
@@ -3553,6 +3569,7 @@ https://fast-channels-prod.akamaized.net/out/v1/6fbb677b6ffc4a4fac47a8fd85c8b333
 https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/playlist/ldsAAAAAA-timeline-samsung-uk/playlist.m3u8
 #https://amg00426-lds-amg00426c2-samsung-th-4625.playouts.now.amagi.tv/playlist.m3u8
 #https://rakutenaa-lds-timeline-rakuten-vdn0o.amagi.tv/playlist/rakutenAA-lds-timeline-rakuten/playlist.m3u8
+#https://amg00426-littledotstudio-timelinenz-samsungnz-n06y3.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
@@ -3563,11 +3580,21 @@ https://autentic-autentichistory-1-au.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",True History
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/true-history/playlist.m3u8
 
+#EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",History & Warfare Now
+https://amg01515-amg01515c89-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0022/playlist.m3u8
+#https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
 
+#EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",History Channel:Classic Car Auctions
+https://amg00276-amg00276c52-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00276-amg00276c52-amgplt0022/playlist.m3u8
 
+#EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",History Channel:Ice Road Tuckers
+https://aenetworks.global.transmit.live/hls/67be3e4696054518835e5d04/v1/aenetworks_iceroadtruckers_1/vizio_us/latest/main/hls/playlist.m3u8
 
+#EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",History Channel:Modern Innovations
+https://amg00276-amg00276c4-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00276-amg00276c4-amgplt0022/playlist.m3u8
 
-
+#EXTINF:-1 tvg-id="484" tvg-logo="" group-title="History",History Channel:Millitary Heroes
+https://amg00276-amg00276c5-vizio-us-4059.playouts.now.amagi.tv/playlist.m3u8
 
 ================================================== MBC ===============================================================================================================
 
@@ -4723,6 +4750,12 @@ https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/
 
 ===================================================================PBS ===================================================================================================
 
+#EXTINF:-1 tvg-logo="" group-title="PBS",PBS Digital Studios
+https://d1l4qxz5lz9v2h.cloudfront.net/10501/88886029/hls/master.m3u8?ads.xumo_channelId=88886029
+
+#EXTINF:-1 tvg-logo="" group-title="PBS",PBS Genealogy
+https://amg02333-pbs-amg02333c14-vizio-us-9692.playouts.now.amagi.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://tv-experience.lg.com.au/images/channels/documentary/625-PBS-History.png" group-title="PBS",PBS History
 https://amg02333-pbs-amg02333c3-lg-au-4538.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-lgau/playlist.m3u8
 
@@ -4734,6 +4767,8 @@ https://amg02333-pbs-amg02333c11-firetv-us-4242.playouts.now.amagi.tv/playlist.m
 #https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
 #https://jmp2.uk/plu-640a64bd73e013000893d4e0.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="PBS",PBS Retro
+https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="" group-title="PBS",PBS Nature
