@@ -350,7 +350,7 @@ http://93.119.105.61:80/play/live.php?extension=ts&mac=00:1A:79:00:14:3C&stream=
 http://93.119.105.61:80/play/live.php?extension=ts&mac=00:1A:79:00:14:3C&stream=441188
 
 #EXTINF:-1 tvg-logo="" group-title="Mac",Disney HD
-http://93.119.105.61:80/play/live.php?mac=00:1A:79:00:14:3C&stream=441207&extension=ts
+
 
 
 
@@ -368,6 +368,9 @@ http://93.119.105.61:80/play/live.php?extension=ts&mac=00:1A:79:00:14:3C&stream=
 http://93.119.105.61:80/play/live.php?mac=00:1A:79:00:14:3C&stream=441111&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="Mac",Eurosports HD
 http://93.119.105.61:80/play/live.php?mac=00:1A:79:00:14:3C&stream=441113&extension=ts
+
+#EXTINF:-1 tvg-logo="" group-title="Mac",Nick
+http://tv.cloudcdn.me:80/live.ts?channelId=90242&deviceMac=00:1A:79:F2:0F:96
 
 ======================================================== AnyOTT ===========================================================================================================
 
